@@ -1,0 +1,18 @@
+{
+  "validLogin": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidLogin": {
+    "username": "WrongUser",
+    "password": "wrongPassword123"
+  },
+  "searchEmployee": {
+    "existingEmployee": "a",
+    "nonExistingEmployee": "XyzNonExistentEmployee999"
+  },
+  "newEmployee": {
+    "firstName": "Ahmed",
+    "lastName": "Automator"
+  }
+}

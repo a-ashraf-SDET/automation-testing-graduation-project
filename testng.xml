@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org">
+<suite name="OrangeHRM Automation Suite" parallel="tests" thread-count="3">
+
+    <listeners>
+        <listener class-name="base.RetryListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="PIM Employee Tests">
+        <classes>
+            <class name="tests.PIMTests"/>
+        </classes>
+    </test>
+
+    <test name="Admin and UI Tests">
+        <classes>
+            <class name="tests.AdminAndUITests"/>
+        </classes>
+    </test>
+
+</suite>
